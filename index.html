@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dora e Ndihmës | Humaniteti na bashkon</title>
+    <link rel="stylesheet" href="css/style.css
+    ">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">🤝 Dora e Ndihmës</div>
+
+        <nav>
+            <a href="#ballina">Ballina</a>
+            <a href="#rreth-nesh">Rreth nesh</a>
+            <a href="#pakot">Pakot</a>
+            <a href="#donatoret">Donatorët</a>
+            <a href="#kontakti">Kontakti</a>
+        </nav>
+    </header>
+
+    <!-- BALLINA -->
+    <section class="hero" id="ballina">
+        <div class="hero-text">
+            <span class="small-title">SË BASHKU BËJMË NDRYSHIMIN</span>
+
+            <h1>Një dorë ndihme,<br>
+                një shpresë më shumë.</h1>
+
+            <p>
+                Çdo kontribut ka rëndësi. Së bashku mund të
+                sjellim buzëqeshje dhe shpresë për familjet
+                që kanë nevojë për ndihmën tonë.
+            </p>
+
+            <a href="#pakot" class="main-btn">Zbulo pakot tona ↓</a>
+        </div>
+    </section>
+
+    <!-- RRETH NESH -->
+    <section class="about" id="rreth-nesh">
+        <span class="section-label">KUSH JEMI NE?</span>
+        <h2>Mirësia fillon me një veprim të vogël</h2>
+
+        <p>
+            Dora e Ndihmës është një projekt humanitar që synon
+            të mbështesë familjet në nevojë përmes donacioneve
+            dhe shpërndarjes së pakove ushqimore, higjienike
+            dhe shkollore. Besojmë se së bashku mund të krijojmë
+            një komunitet më të mirë.
+        </p>
+    </section>
+
+    <!-- STATISTIKAT -->
+    <section class="stats">
+        <div>
+            <h2>120+</h2>
+            <p>Familje të ndihmuara</p>
+        </div>
+
+        <div>
+            <h2>85+</h2>
+            <p>Donatorë</p>
+        </div>
+
+        <div>
+            <h2>200+</h2>
+            <p>Pako të shpërndara</p>
+        </div>
+    </section>
+
+    <!-- PAKOT -->
+    <section class="packages" id="pakot">
+
+        <span class="section-label">KONTRIBUO ME NE</span>
+        <h2>Pakot tona humanitare</h2>
+
+        <p class="subtitle">
+            Zgjedh një pako dhe zbulo produktet që përmban.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <img
+                    src="https://images.unsplash.com/photo-1586201375761-83865001e31c?w=700"
+                    alt="Oriz dhe produkte ushqimore">
+
+                <div class="card-content">
+                    <span class="category">USHQIM</span>
+                    <h3>🥫 Pako Ushqimore</h3>
+                    <p>Produkte bazë për nevojat e përditshme të familjeve.</p>
+                    <button onclick="showPackage('food')">
+                        Shiko detajet →
+                    </button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img
+                    src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700"
+                    alt="Produkte higjienike">
+
+                <div class="card-content">
+                    <span class="category">HIGJIENË</span>
+                    <h3>🧼 Pako Higjienike</h3>
+                    <p>Produkte për pastërtinë dhe kujdesin personal.</p>
+                    <button onclick="showPackage('hygiene')">
+                        Shiko detajet →
+                    </button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img
+                    src="https://images.unsplash.com/photo-1453738773917-9c3eff1db985?w=700"
+                    alt="Mjete shkollore">
+
+                <div class="card-content">
+                    <span class="category">ARSIM</span>
+                    <h3>📚 Pako Shkollore</h3>
+                    <p>Mjete shkollore për të ndihmuar fëmijët.</p>
+                    <button onclick="showPackage('school')">
+                        Shiko detajet →
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- DONATORET -->
+    <section class="donors" id="donatoret">
+
+        <span class="section-label">BASHKËPUNËTORËT TANË</span>
+        <h2>Donatorët tanë</h2>
+        <p class="subtitle">
+            Çdo ndihmë është një hap drejt një të ardhmeje më të mirë.
+        </p>
+
+        <div class="donor-cards">
+
+            <div class="donor-card">
+                <div>🏢</div>
+                <h3>Bizneset lokale</h3>
+                <p>Mbështetje me produkte dhe donacione.</p>
+            </div>
+
+            <div class="donor-card">
+                <div>👨‍👩‍👧</div>
+                <h3>Qytetarët</h3>
+                <p>Kontributi i secilit bën ndryshim.</p>
+            </div>
+
+            <div class="donor-card">
+                <div>❤️</div>
+                <h3>Vullnetarët</h3>
+                <p>Koha dhe përkushtimi i tyre janë të çmuara.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FAMILJET -->
+    <section class="families">
+
+        <span class="section-label">QËLLIMI YNË</span>
+        <h2>Familjet në nevojë meritojnë përkrahje</h2>
+
+        <p>
+            Ne punojmë që ndihma të arrijë tek familjet që kanë
+            më së shumti nevojë. Çdo pako përfaqëson kujdes,
+            solidaritet dhe shpresë.
+        </p>
+
+        <div class="quote">
+            "Së bashku mund ta bëjmë botën pak më të mirë."
+        </div>
+    </section>
+
+    <!-- KONTAKTI -->
+    <section class="contact" id="kontakti">
+
+        <span class="section-label">NA KONTAKTO</span>
+        <h2>Bëhu pjesë e ndryshimit!</h2>
+
+        <p>Plotëso formularin dhe na trego si dëshiron të ndihmosh.</p>
+
+        <form id="donationForm">
+
+            <input type="text" id="name"
+                placeholder="Emri dhe mbiemri" required>
+
+            <input type="email" id="email"
+                placeholder="Email adresa" required>
+
+            <select id="donation" required>
+                <option value="">Zgjedh llojin e kontributit</option>
+                <option>Donacion ushqimor</option>
+                <option>Donacion higjienik</option>
+                <option>Donacion shkollor</option>
+                <option>Vullnetarizëm</option>
+            </select>
+
+            <button type="submit">Dërgo mesazhin ❤️</button>
+
+        </form>
+
+        <p id="message"></p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>🤝 Dora e Ndihmës</h2>
+        <p>Së bashku për një komunitet më të mirë.</p>
+        <p>© 2026 Dora e Ndihmës | Projekti ynë humanitar</p>
+    </footer>
+
+
+    <!-- Dritarja e detajeve të pakos -->
+    <div class="modal" id="packageModal">
+
+        <div class="modal-content">
+
+            <button class="modal-close" onclick="closePackage()">
+                &times;
+            </button>
+
+            <span class="section-label">ZBULO PAKON</span>
+
+            <h2 id="modalTitle">Pakoja</h2>
+
+            <p class="modal-subtitle">
+                Produktet që përfshihen në këtë pako
+            </p>
+
+            <div class="product-grid" id="productList"></div>
+
+            <div class="total-box">
+                <span>Çmimi total i pakos:</span>
+                <strong id="totalPrice">0.00 €</strong>
+            </div>
+
+            <button class="modal-close-btn" onclick="closePackage()">
+                Mbyll dritaren
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

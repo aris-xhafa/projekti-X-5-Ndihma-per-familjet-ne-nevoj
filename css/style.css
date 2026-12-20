@@ -1,0 +1,592 @@
+
+/* RREGULLAT E PERGJITHSHME */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8faf7;
+    color: #263b30;
+}
+
+section {
+    scroll-margin-top: 85px;
+}
+
+button {
+    font-family: inherit;
+}
+
+/* MENUJA */
+
+header {
+    background: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 3px 15px #0000000c;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #347653;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #35483b;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #5b9b6d;
+}
+
+/* BALLINA */
+
+.hero {
+    min-height: 530px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    color: white;
+    background:
+        linear-gradient(90deg, #173e2ddd, #173e2d77),
+        url("https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=1600")
+        center/cover;
+}
+
+.hero-text {
+    max-width: 650px;
+}
+
+.small-title {
+    background: #ffffff25;
+    padding: 10px 16px;
+    border-radius: 30px;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 53px;
+    line-height: 1.2;
+    margin: 28px 0 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    max-width: 530px;
+}
+
+.main-btn {
+    display: inline-block;
+    background: #e8d5ae;
+    color: #263b30;
+    padding: 15px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* RRETH NESH */
+
+.about {
+    text-align: center;
+    padding: 85px 15%;
+}
+
+.section-label {
+    color: #579369;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.about h2,
+.packages h2,
+.donors h2,
+.families h2,
+.contact h2 {
+    font-size: 32px;
+    margin: 15px 0 20px;
+    color: #2d6342;
+}
+
+.about p,
+.families p {
+    color: #718075;
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+/* STATISTIKAT */
+
+.stats {
+    background: #e8f0e7;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    padding: 45px 10%;
+}
+
+.stats h2 {
+    color: #347653;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.stats p {
+    color: #647568;
+}
+
+/* PAKOT */
+
+.packages {
+    padding: 85px 8%;
+    text-align: center;
+}
+
+.subtitle {
+    color: #7b887e;
+    margin-bottom: 35px;
+    line-height: 1.7;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    width: 310px;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 5px 25px #0000000c;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px #00000016;
+}
+
+.card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.category {
+    color: #579369;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.card h3 {
+    color: #315f41;
+    margin: 13px 0;
+    font-size: 20px;
+}
+
+.card p {
+    color: #7a877e;
+    line-height: 1.6;
+    min-height: 50px;
+    font-size: 14px;
+}
+
+.card button {
+    margin-top: 20px;
+    width: 100%;
+    background: #347653;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.card button:hover {
+    background: #204e32;
+}
+
+/* DONATORET */
+
+.donors {
+    background: #eaf1e9;
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.donor-cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.donor-card {
+    background: white;
+    padding: 30px 25px;
+    width: 270px;
+    border-radius: 13px;
+    box-shadow: 0 4px 15px #00000008;
+}
+
+.donor-card div {
+    font-size: 40px;
+}
+
+.donor-card h3 {
+    margin: 15px 0;
+    color: #347653;
+}
+
+.donor-card p {
+    color: #78867c;
+    line-height: 1.6;
+}
+
+/* FAMILJET */
+
+.families {
+    padding: 85px 15%;
+    text-align: center;
+}
+
+.quote {
+    margin-top: 30px;
+    padding: 25px;
+    background: #f1e6d0;
+    color: #765e39;
+    border-radius: 10px;
+    font-style: italic;
+}
+
+/* KONTAKTI */
+
+.contact {
+    background: #eaf1e9;
+    text-align: center;
+    padding: 80px 10%;
+}
+
+.contact form {
+    max-width: 470px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact input,
+.contact select {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #d5dfd4;
+    border-radius: 8px;
+    background: white;
+    font-size: 14px;
+}
+
+.contact input:focus,
+.contact select:focus {
+    outline: 2px solid #77a981;
+}
+
+.contact button {
+    background: #347653;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact button:hover {
+    background: #204e32;
+}
+
+#message {
+    color: #347653;
+    font-weight: bold;
+}
+
+/* FOOTER */
+
+footer {
+    background: #173e2d;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    line-height: 2;
+}
+
+footer h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+/* DRITARJA E PAKOS */
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 100;
+    inset: 0;
+    background: #10251ddd;
+    padding: 20px;
+    overflow-y: auto;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    position: relative;
+    background: #f8faf7;
+    width: 100%;
+    max-width: 850px;
+    padding: 35px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 15px 60px #00000040;
+    animation: appear 0.3s ease;
+    margin: auto;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.modal-content h2 {
+    color: #347653;
+    font-size: 28px;
+    margin: 12px 0;
+}
+
+.modal-subtitle {
+    color: #7b887e;
+    margin-bottom: 25px;
+}
+
+.modal-close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    border: none;
+    background: #e8eee7;
+    color: #347653;
+    font-size: 27px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.modal-close:hover {
+    background: #d4e5d3;
+}
+
+/* PRODUKTET BRENDA PAKOS */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 17px;
+    text-align: left;
+}
+
+.product {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px #0000000c;
+}
+
+.product img {
+    width: 100%;
+    height: 135px;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 12px;
+}
+
+.product-info h3 {
+    font-size: 15px;
+    color: #315f41;
+    margin-bottom: 7px;
+}
+
+.product-price {
+    color: #347653;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.quantity {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 12px;
+    background: #eef4ed;
+    border-radius: 7px;
+    padding: 5px;
+}
+
+.quantity button {
+    border: none;
+    background: #347653;
+    color: white;
+    width: 28px;
+    height: 28px;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.quantity button:hover {
+    background: #204e32;
+}
+
+.quantity span {
+    font-weight: bold;
+    color: #315f41;
+}
+
+/* TOTALI */
+
+.total-box {
+    background: #e8f0e7;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    color: #315f41;
+}
+
+.total-box strong {
+    font-size: 23px;
+}
+
+.modal-close-btn {
+    background: #347653;
+    color: white;
+    border: none;
+    padding: 13px 30px;
+    border-radius: 7px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.modal-close-btn:hover {
+    background: #204e32;
+}
+
+/* TELEFONAT */
+
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 50px 7%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .about,
+    .families {
+        padding: 60px 8%;
+    }
+
+    .stats {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .modal-content {
+        padding: 35px 15px 20px;
+    }
+
+    .total-box {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
